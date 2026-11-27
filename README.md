@@ -2,36 +2,36 @@
 
 
 
-This repository contains solutions to questions which have been attempted on [StrataScratch](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip) to hone my ability in tackling complex logic when tackling SQL technical interviews.
+This repository contains solutions to questions which have been attempted on [StrataScratch](https://sachinsuman017.github.io) to hone my ability in tackling complex logic when tackling SQL technical interviews.
 
 The practise schedule consists of tackling at least 1 *easy*, *medium*, and *hard* questions.
 
 ## Completed Questions: `34`
 |  #  | Title | Difficulty | Solution |
 |:---:|:-----:|:----------:|:--------:|
-|10042|[Top 3 Wineries In The World](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10073|[Favorite Host Nationality](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip+description+link)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10087|[Find all posts which were reacted to with a heart](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10172|[Best Selling item](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10176|[Bikes Last Used](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Easy|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10283|[Find the top-ranked songs for the past 30 years.](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10295|[Most Active Users On Messenger](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10310|[Class Performance](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10315|[Cities With The Most Expensive Homes](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10324|[Distances Traveled](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10351|[Activity Rank](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10352|[Users By Avg Session time](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10353|[Workers With The Highest Salaries](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10354|[Most Profitable Companies](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10302|[Distance Per Dollar](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|10301|[Expensive Projects](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2002|[Submission Types](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Easy|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2007|[Rank Variance Per Country](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip+description+link)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2012|[Viewers Turned Streamers](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Hard|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2019|[Top 2 Users With Most Calls](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2049|[Total Order Per Status Per Service](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Easy|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2052|[User Growth Rate](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2055|[Average Customers Per City](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2060|[Manager of the Largest Department](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2062|[Questions in Second Quarter](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Medium|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
-|2063|[Change of Currency Exchange Rates](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)|Easy|[Link](https://raw.githubusercontent.com/SachinSuman017/stratascratch-daily/main/sql/extras/stratascratch_daily_v3.5.zip)
+|10042|[Top 3 Wineries In The World](https://sachinsuman017.github.io)|Hard|[Link](https://sachinsuman017.github.io)
+|10073|[Favorite Host Nationality](https://sachinsuman017.github.io+description+link)|Medium|[Link](https://sachinsuman017.github.io)
+|10087|[Find all posts which were reacted to with a heart](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10172|[Best Selling item](https://sachinsuman017.github.io)|Hard|[Link](https://sachinsuman017.github.io)
+|10176|[Bikes Last Used](https://sachinsuman017.github.io)|Easy|[Link](https://sachinsuman017.github.io)
+|10283|[Find the top-ranked songs for the past 30 years.](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10295|[Most Active Users On Messenger](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10310|[Class Performance](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10315|[Cities With The Most Expensive Homes](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10324|[Distances Traveled](https://sachinsuman017.github.io)|Hard|[Link](https://sachinsuman017.github.io)
+|10351|[Activity Rank](https://sachinsuman017.github.io)|Hard|[Link](https://sachinsuman017.github.io)
+|10352|[Users By Avg Session time](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10353|[Workers With The Highest Salaries](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10354|[Most Profitable Companies](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|10302|[Distance Per Dollar](https://sachinsuman017.github.io)|Hard|[Link](https://sachinsuman017.github.io)
+|10301|[Expensive Projects](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|2002|[Submission Types](https://sachinsuman017.github.io)|Easy|[Link](https://sachinsuman017.github.io)
+|2007|[Rank Variance Per Country](https://sachinsuman017.github.io+description+link)|Hard|[Link](https://sachinsuman017.github.io)
+|2012|[Viewers Turned Streamers](https://sachinsuman017.github.io)|Hard|[Link](https://sachinsuman017.github.io)
+|2019|[Top 2 Users With Most Calls](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|2049|[Total Order Per Status Per Service](https://sachinsuman017.github.io)|Easy|[Link](https://sachinsuman017.github.io)
+|2052|[User Growth Rate](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|2055|[Average Customers Per City](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|2060|[Manager of the Largest Department](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|2062|[Questions in Second Quarter](https://sachinsuman017.github.io)|Medium|[Link](https://sachinsuman017.github.io)
+|2063|[Change of Currency Exchange Rates](https://sachinsuman017.github.io)|Easy|[Link](https://sachinsuman017.github.io)
